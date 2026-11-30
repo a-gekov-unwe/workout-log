@@ -1,0 +1,16 @@
+# Connection settings for your own SQL Server.
+#
+# 1. Copy this file and rename the copy to:  db.properties
+# 2. Change the values below.
+#
+# db.properties is listed in .gitignore, so it is NOT uploaded to GitHub.
+# Without db.properties the app uses the university hall server (INF-2067-01).
+#
+# Use the same server name you type in SSMS. A backslash must be written twice:
+#   server=localhost\\SQLEXPRESS
+# Other examples:  server=localhost   or   server=localhost:1433
+
+server=localhost\\SQLEXPRESS
+database=gymlog
+user=sa
+password=your_sa_password

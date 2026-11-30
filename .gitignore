@@ -1,0 +1,10 @@
+# Compiled classes
+bin/
+*.class
+
+# Private connection settings (your own sa password) - never upload
+db.properties
+
+# OS / editor files
+.DS_Store
+Thumbs.db
